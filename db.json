@@ -1,0 +1,211 @@
+{
+  "admins": [
+    {
+      "id": "1",
+      "name": "Super Admin",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "role": "superadmin",
+      "avatar": "https://ui-avatars.com/api/?name=Super+Admin&background=0f172a&color=fff"
+    },
+    {
+      "id": "2",
+      "name": "Staff Gudang",
+      "email": "staff@gmail.com",
+      "password": "staff123",
+      "role": "editor",
+      "avatar": "https://ui-avatars.com/api/?name=Staff+Gudang&background=random"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "user@example.com",
+      "password": "user123",
+      "address": "Jl. Contoh No. 1",
+      "phone": "08111111111"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "password": "user123",
+      "address": "Jl. Mawar Melati",
+      "phone": "08222222222"
+    },
+    {
+      "id": "3",
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "password": "user123",
+      "address": "Jl. Anggrek No. 5",
+      "phone": "08333333333"
+    },
+    {
+      "id": "4",
+      "name": "Budi Santoso",
+      "email": "budi@gmail.com",
+      "password": "user123",
+      "address": "Jl. Sudirman Jakarta",
+      "phone": "08123456789"
+    }
+  ],
+  "products": [
+    {
+      "id": "vxujaszda4c3",
+      "title": "Tablet Android",
+      "price": 230,
+      "category": "Tablets",
+      "description": "Rendimiento increíble: tableta Android FEONAL con sistema de procesamiento de alta velocidad de 9.0 Pie...",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642383470/Productos%20Amazonas/pnfeemxgw1gn6zwomjrw.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642383474/Productos%20Amazonas/dn70glmdlp0a3kebhytu.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642383480/Productos%20Amazonas/vz3354fkelfmungtyqse.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1642383484/Productos%20Amazonas/xq5poljsmb7b7kszumim.jpg",
+      "brand": "FEONAL",
+      "rate": 2,
+      "quantity": 38
+    },
+    {
+      "id": "aax678943vc1",
+      "title": "GoPro HERO9 Black",
+      "price": 320,
+      "category": "Cameras",
+      "description": "Vídeo 5K: graba video impresionante con resolución de hasta 5K...",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683660611/Productos%20Amazonas/a1_nngj5g.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683660611/Productos%20Amazonas/a2_vbmukf.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683660611/Productos%20Amazonas/a3_ldxxw2.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1683660611/Productos%20Amazonas/ab_qzlxqa.jpg",
+      "brand": "GoPro",
+      "rate": 3,
+      "quantity": 7
+    },
+    {
+      "id": "zass0plmbnuj",
+      "title": "Auriculares inalámbricos | ANC+ENC",
+      "price": 60,
+      "category": "Headphones",
+      "description": "Pantalla LED de alimentación y reproducción de 30 horas...",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683658716/Productos%20Amazonas/au1_j5zlvb.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683658716/Productos%20Amazonas/au3_mjd8dh.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683658716/Productos%20Amazonas/au2_gv0fgc.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1683658717/Productos%20Amazonas/aub_e4l6tz.jpg",
+      "brand": "ZBC",
+      "rate": 3,
+      "quantity": 29
+    },
+    {
+      "id": "cccc555111zm9",
+      "title": "Auriculares BMANI-VEAT00L",
+      "price": 40,
+      "category": "Headphones",
+      "description": "Funda de carga con pantallas LED duales...",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683658515/Productos%20Amazonas/au1_g4bpki.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683658515/Productos%20Amazonas/au2_fxcecs.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683658515/Productos%20Amazonas/au3_bt8df8.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1683658517/Productos%20Amazonas/aub_mbaoue.jpg",
+      "brand": "BMANI",
+      "rate": 3,
+      "quantity": 10
+    },
+    {
+      "id": "763gsajwu200",
+      "title": "Microsoft Surface Pro 8",
+      "price": 600,
+      "category": "Tablets",
+      "description": "La potencia de un portátil con la flexibilidad de una tablet...",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683667637/Productos%20Amazonas/a1_vjhady.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683667637/Productos%20Amazonas/a3_acylwy.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1683667638/Productos%20Amazonas/a2_gqzyvf.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1683667638/Productos%20Amazonas/ab_kevnbn.jpg",
+      "brand": "Microsoft",
+      "rate": 2,
+      "quantity": 24
+    },
+    {
+      "id": "6YSAZO5TW9GV",
+      "title": "Celular XYT 2020 f50 x",
+      "price": 300,
+      "category": "Cellphones",
+      "description": "Celular con capacidad de 20G. Cámara de alta resolución...",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642786067/Productos%20Amazonas/wyaquvurg9t1zxkjzkse.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642786075/Productos%20Amazonas/zaaj2eng7dycgaoqqpcc.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642786082/Productos%20Amazonas/gitqxcjjsmwuoptnfohl.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1642786092/Productos%20Amazonas/suxnthxyquc4at04m1jq.png",
+      "brand": "XYT",
+      "rate": 1,
+      "quantity": 2
+    },
+    {
+      "id": "90vwnmuetpo0",
+      "title": "Samsung Tab A7",
+      "price": 700,
+      "category": "Tablets",
+      "description": "El entretenimiento va a donde vayas...",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642383188/Productos%20Amazonas/jvir27rq7cbcg6qlygte.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642383195/Productos%20Amazonas/c2j486emxliyudrzf7jh.jpg",
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642383204/Productos%20Amazonas/thbkkf6fpyzwz0gbdy4z.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1642383218/Productos%20Amazonas/fa5qbv8u8tfuaklodldq.jpg",
+      "brand": "Samsung",
+      "rate": 5,
+      "quantity": 13
+    },
+    {
+      "id": "2ru7kuf1l5x",
+      "title": "Laptop Lenovo Test",
+      "price": 1,
+      "category": "Laptops",
+      "description": "Laptop untuk testing sistem.",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642785175/Productos%20Amazonas/drkxt0jcihgqjik7kmwp.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1642785175/Productos%20Amazonas/drkxt0jcihgqjik7kmwp.jpg",
+      "brand": "lenovo",
+      "rate": 3,
+      "quantity": 13
+    },
+    {
+      "title": "celin",
+      "price": 10,
+      "description": "aa",
+      "category": "Laptops",
+      "images": [
+        "https://res.cloudinary.com/silviajcn/image/upload/v1642383484/Productos%20Amazonas/xq5poljsmb7b7kszumim.jpg"
+      ],
+      "banner": "https://res.cloudinary.com/silviajcn/image/upload/v1642383484/Productos%20Amazonas/xq5poljsmb7b7kszumim.jpg",
+      "brand": "FEONAL",
+      "rate": 3,
+      "quantity": 11,
+      "id": "9rfiuf24u4"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord001",
+      "userId": "1",
+      "products": [
+        {
+          "productId": "vxujaszda4c3",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 230,
+      "status": "pending",
+      "date": "2023-11-27"
+    }
+  ]
+}
